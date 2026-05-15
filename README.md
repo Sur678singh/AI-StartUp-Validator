@@ -90,7 +90,7 @@ StartupAI/
 ├── requirements.txt
 ├── .env
 │
-├── frontend/
+├── public/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
@@ -118,8 +118,8 @@ StartupAI/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/your-username/startup-ai-validator.git
-cd startup-ai-validator
+git clone https://github.com/your-username/AI-startup-validator.git
+cd AI-startup-validator
 ```
 
 ## 3️⃣ Install Dependencies

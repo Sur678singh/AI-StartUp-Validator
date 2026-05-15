@@ -1,5 +1,5 @@
 // API Configuration
-const API_BASE_URL = 'http://localhost:8000';
+const API_BASE_URL = 'https://ai-startup-validator-wvw9.onrender.com';
 
 // Store current report data
 let currentReportData = null;
